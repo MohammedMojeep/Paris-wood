@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا | باريس للخشب</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fas fa-tree"></i> باريس للخشب
+            </a>
+            <ul class="nav-links">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="products.html">المنتجات</a></li>
+                <li><a href="contact.html" class="active">تواصل معنا</a></li>
+                <li>
+                    <a href="cart.html" class="cart-icon-container">
+                        <i class="fas fa-shopping-cart fa-lg"></i>
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                </li>
+            </ul>
+            <div class="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <div style="background-color: var(--dark-color); color: white; padding: 40px 0; text-align: center;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 10px;">تواصل معنا</h1>
+        <p>نحن هنا للرد على استفساراتكم وتلبية احتياجاتكم من الأخشاب</p>
+    </div>
+
+    <section class="container">
+        <div class="contact-container">
+            <!-- معلومات التواصل -->
+            <div class="contact-info">
+                <h3>معلومات الاتصال</h3>
+                <p style="color: var(--text-light); margin-bottom: 30px;">يسعدنا تواصلكم معنا عبر القنوات التالية أو من خلال تعبئة النموذج.</p>
+                
+                <div class="contact-item">
+                    <div style="background: var(--light-bg); width: 50px; height: 50px; display: flex; justify-content: center; align-items: center; border-radius: 50%;">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">العنوان</h4>
+                        <p style="color: var(--text-light);">صنعاء,اليمن</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div style="background: var(--light-bg); width: 50px; height: 50px; display: flex; justify-content: center; align-items: center; border-radius: 50%;">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">الهاتف</h4>
+                        <p style="color: var(--text-light); direction: ltr; text-align: right;">772 062 777 +967</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div style="background: var(--light-bg); width: 50px; height: 50px; display: flex; justify-content: center; align-items: center; border-radius: 50%;">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4 style="margin-bottom: 5px;">البريد الإلكتروني</h4>
+                        <p style="color: var(--text-light);"> mohammedmojeep4063155@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- نموذج التواصل -->
+            <div class="checkout-form">
+                <form id="contactForm" onsubmit="event.preventDefault(); showToast('تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.'); this.reset();">
+                    <div class="form-group">
+                        <label class="form-label">الاسم</label>
+                        <input type="text" class="form-control" required placeholder="اسمك الكريم">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">البريد الإلكتروني</label>
+                        <input type="email" class="form-control" required placeholder="example@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">الرسالة</label>
+                        <textarea class="form-control" rows="5" required placeholder="اكتب رسالتك أو استفسارك هنا..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="copyright" style="border-top: none; padding: 20px 0;">
+            &copy; 2026 باريس للخشب. جميع الحقوق محفوظة.
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
